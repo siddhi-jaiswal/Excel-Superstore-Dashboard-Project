@@ -1,0 +1,4 @@
+Superstore Excel Dashboard Project
+Tool: Microsoft Excel
+Goal: Convert raw sales data into business insights using charts and dashboards.
+Outcome: Sales, profit, and customer insights derived from visualization.
